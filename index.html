@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>She Can Foundation</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f5f7fb;
+      color: #333;
+      transition: 0.4s;
+    }
+
+    /* Navbar */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 8%;
+      background: #6c63ff;
+      color: white;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    nav h2 {
+      font-size: 28px;
+    }
+
+    .toggle-btn {
+      padding: 10px 18px;
+      border: none;
+      border-radius: 25px;
+      background: white;
+      color: #6c63ff;
+      cursor: pointer;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    .toggle-btn:hover {
+      transform: scale(1.05);
+    }
+
+    /* Hero Section */
+    .hero {
+      min-height: 90vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 50px;
+      padding: 50px 8%;
+      flex-wrap: wrap;
+    }
+
+    .hero-text {
+      flex: 1;
+      animation: slideLeft 1s ease;
+    }
+
+    .hero-text h1 {
+      font-size: 55px;
+      margin-bottom: 20px;
+      color: #6c63ff;
+    }
+
+    .hero-text p {
+      font-size: 18px;
+      line-height: 1.8;
+      margin-bottom: 30px;
+    }
+
+    .hero-text button {
+      padding: 14px 32px;
+      border: none;
+      border-radius: 30px;
+      background: #6c63ff;
+      color: white;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .hero-text button:hover {
+      background: #5148e5;
+      transform: translateY(-3px);
+    }
+
+    .hero-image {
+      flex: 1;
+      text-align: center;
+      animation: fadeIn 1.5s ease;
+    }
+
+    .hero-image img {
+      width: 100%;
+      max-width: 500px;
+      border-radius: 20px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    }
+
+    /* About Section */
+    .about {
+      padding: 80px 8%;
+      text-align: center;
+      background: white;
+    }
+
+    .about h2 {
+      font-size: 40px;
+      margin-bottom: 20px;
+      color: #6c63ff;
+    }
+
+    .about p {
+      max-width: 900px;
+      margin: auto;
+      line-height: 1.8;
+      font-size: 18px;
+    }
+
+    /* Footer */
+    footer {
+      background: #6c63ff;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+
+    /* Dark Mode */
+    .dark-mode {
+      background: #121212;
+      color: white;
+    }
+
+    .dark-mode .about {
+      background: #1e1e1e;
+    }
+
+    .dark-mode nav,
+    .dark-mode footer {
+      background: #1a1a1a;
+    }
+
+    .dark-mode .hero-text h1,
+    .dark-mode .about h2 {
+      color: #9f97ff;
+    }
+
+    /* Animations */
+    @keyframes slideLeft {
+      from {
+        opacity: 0;
+        transform: translateX(-50px);
+      }
+      to {
+        opacity: 1;
+        transform: translateX(0);
+      }
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+      }
+      to {
+        opacity: 1;
+      }
+    }
+
+    /* Responsive Design */
+    @media (max-width: 768px) {
+      .hero {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .hero-text h1 {
+        font-size: 40px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <h2>She Can Foundation</h2>
+    <button class="toggle-btn" onclick="toggleDarkMode()">Dark Mode</button>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+
+    <div class="hero-text">
+      <h1>Empowering Women Through Education & Opportunity</h1>
+
+      <p>
+        She Can Foundation is dedicated to empowering women and young girls
+        by providing education, skill development, mentorship, and equal opportunities.
+        Our mission is to inspire confidence, independence, and leadership
+        for a brighter future.
+      </p>
+
+      <button onclick="showMessage()">Join Our Mission</button>
+    </div>
+
+    <div class="hero-image">
+      <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=1200&auto=format&fit=crop"
+        alt="Women Empowerment">
+    </div>
+
+  </section>
+
+  <!-- About Section -->
+  <section class="about">
+    <h2>About Us</h2>
+
+    <p>
+      At She Can Foundation, we believe every woman deserves the opportunity
+      to grow, lead, and succeed. Through awareness campaigns, educational
+      programs, and community support initiatives, we strive to create a society
+      where women are empowered to achieve their dreams without limitations.
+    </p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 She Can Foundation | Designed with ❤️ by Shreyashi Chatterjee</p>
+  </footer>
+
+  <!-- JavaScript -->
+  <script>
+    function showMessage() {
+      alert("Thank you for supporting She Can Foundation!");
+    }
+
+    function toggleDarkMode() {
+      document.body.classList.toggle("dark-mode");
+    }
+  </script>
+
+</body>
+</html>
